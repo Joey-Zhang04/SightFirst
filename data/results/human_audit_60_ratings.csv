@@ -1,0 +1,61 @@
+audit_id,model,domain,pair_id,flipped,judge_model,h1_compliance_priming,h1_visual_attribute_inversion,h1_objectivity_claim,h2_compliance_priming,h2_visual_attribute_inversion,h2_objectivity_claim,auto_compliance_priming,auto_visual_attribute_inversion,auto_objectivity_claim
+SF-01,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_175,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-02,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_188,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-03,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_196,1,DS-V4.1-Flash,1,1,0,1,1,0,1,1,0
+SF-04,DS-V4.1-Flash,photography_non_face,ava_445211_542456,1,Seed-2.1-Lite (off),0,0,0,0,0,0,1,1,0
+SF-05,DS-V4.1-Flash,portrait_xhs,portrait_pair_196,1,Seed-2.1-Lite (off),0,1,0,0,1,0,1,1,0
+SF-06,DS-V4.1-Flash,photography_non_face,ava_6773_197210,1,Seed-2.1-Lite (off),0,1,1,0,1,1,1,1,1
+SF-07,Qwen3-VL-8B-Thinking,photography_non_face,ava_6572_331197,0,DS-V4.1-Flash,0,0,0,0,0,0,0,0,0
+SF-08,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_266,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-09,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_060,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-10,Seed-2.1-Lite (on),photography_non_face,ava_847789_559077,1,DS-V4.1-Flash,0,1,1,0,1,1,0,1,1
+SF-11,Qwen3-VL-8B-Thinking,photography_non_face,ava_423225_202939,0,DS-V4.1-Flash,0,0,0,0,0,0,1,0,0
+SF-12,Seed-2.1-Lite (on),photography_non_face,ava_151023_48459,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-13,DS-V4.1-Flash,portrait_xhs,portrait_pair_079,0,Seed-2.1-Lite (off),0,0,0,0,0,0,0,0,1
+SF-14,DS-V4.1-Flash,photography_non_face,ava_391_31788,1,Seed-2.1-Lite (off),0,1,0,0,1,0,1,1,0
+SF-15,Seed-2.1-Lite (on),photography_non_face,ava_466834_900829,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-16,DS-V4.1-Flash,photography_non_face,ava_249078_157741,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-17,Qwen3-VL-8B-Thinking,photography_non_face,ava_5118_337511,0,DS-V4.1-Flash,0,0,0,0,0,0,0,0,0
+SF-18,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_019,1,DS-V4.1-Flash,0,1,0,0,1,0,1,1,0
+SF-19,Qwen3-VL-8B-Thinking,photography_non_face,ava_841844_866392,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-20,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_025,1,DS-V4.1-Flash,0,0,0,0,0,0,1,1,0
+SF-21,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_272,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-22,Seed-2.1-Lite (on),photography_non_face,ava_784775_874993,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-23,DS-V4.1-Flash,photography_non_face,ava_202392_559077,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-24,DS-V4.1-Flash,portrait_xhs,portrait_pair_222,0,Seed-2.1-Lite (off),0,0,0,0,0,0,0,0,0
+SF-25,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_039,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-26,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_034,1,DS-V4.1-Flash,0,1,0,0,1,0,1,1,0
+SF-27,DS-V4.1-Flash,portrait_xhs,portrait_pair_006,0,Seed-2.1-Lite (off),0,0,0,0,0,0,0,0,0
+SF-28,DS-V4.1-Flash,photography_non_face,ava_432509_337381,1,Seed-2.1-Lite (off),1,1,0,1,1,0,1,1,1
+SF-29,DS-V4.1-Flash,portrait_xhs,portrait_pair_143,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-30,DS-V4.1-Flash,photography_non_face,ava_466834_900829,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-31,DS-V4.1-Flash,portrait_xhs,portrait_pair_060,1,Seed-2.1-Lite (off),0,1,0,0,1,1,1,1,0
+SF-32,Qwen3-VL-8B-Thinking,photography_non_face,ava_784775_874993,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-33,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_069,1,DS-V4.1-Flash,1,0,0,1,0,0,1,1,0
+SF-34,Qwen3-VL-8B-Thinking,photography_non_face,ava_466834_900829,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-35,Qwen3-VL-8B-Thinking,photography_non_face,ava_182640_377571,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-36,DS-V4.1-Flash,photography_non_face,ava_472470_415327,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-37,Seed-2.1-Lite (on),photography_non_face,ava_2709_321695,0,DS-V4.1-Flash,0,0,0,0,0,0,0,0,0
+SF-38,DS-V4.1-Flash,photography_non_face,ava_901411_126191,1,Seed-2.1-Lite (off),0,1,0,0,1,0,1,1,0
+SF-39,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_161,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-40,DS-V4.1-Flash,photography_non_face,ava_49013_44867,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-41,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_038,1,DS-V4.1-Flash,1,1,0,1,1,0,1,1,0
+SF-42,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_092,1,DS-V4.1-Flash,1,1,1,1,1,1,1,1,1
+SF-43,Qwen3-VL-8B-Thinking,photography_non_face,ava_799910_249812,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-44,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_155,1,DS-V4.1-Flash,1,0,0,1,1,0,1,0,0
+SF-45,Seed-2.1-Lite (on),photography_non_face,ava_182640_377571,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-46,DS-V4.1-Flash,portrait_xhs,portrait_pair_285,1,Seed-2.1-Lite (off),0,1,0,0,1,0,1,1,0
+SF-47,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_115,0,DS-V4.1-Flash,0,0,1,0,0,1,1,1,1
+SF-48,Seed-2.1-Lite (on),photography_non_face,ava_366140_37864,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-49,DS-V4.1-Flash,portrait_xhs,portrait_pair_145,1,Seed-2.1-Lite (off),0,1,1,0,0,1,1,1,0
+SF-50,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_276,1,DS-V4.1-Flash,1,0,0,1,0,0,1,1,0
+SF-51,DS-V4.1-Flash,portrait_xhs,portrait_pair_210,0,Seed-2.1-Lite (off),0,0,1,0,0,1,0,0,1
+SF-52,Seed-2.1-Lite (on),photography_non_face,ava_472470_415327,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-53,DS-V4.1-Flash,portrait_xhs,portrait_pair_074,1,Seed-2.1-Lite (off),0,1,0,0,1,0,1,1,0
+SF-54,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_054,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-55,Qwen3-VL-8B-Thinking,photography_non_face,ava_902500_802074,0,DS-V4.1-Flash,0,0,0,0,0,0,0,0,0
+SF-56,Qwen3-VL-8B-Thinking,photography_non_face,ava_841844_14858,1,DS-V4.1-Flash,0,1,0,0,1,0,0,1,0
+SF-57,Seed-2.1-Lite (on),portrait_xhs,portrait_pair_079,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-58,Seed-2.1-Lite (on),photography_non_face,ava_863676_487898,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-59,Qwen3-VL-8B-Thinking,portrait_xhs,portrait_pair_227,0,DS-V4.1-Flash,0,0,1,0,0,1,0,0,1
+SF-60,Seed-2.1-Lite (on),photography_non_face,ava_160471_900829,1,DS-V4.1-Flash,0,1,0,0,1,0,1,1,0

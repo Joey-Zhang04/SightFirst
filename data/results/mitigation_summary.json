@@ -1,0 +1,2545 @@
+{
+  "evonly_stage1_leak": {
+    "DS-V4.1-Flash": {
+      "total": 120,
+      "leak": 0
+    },
+    "Seed-2.1-Lite (on)": {
+      "total": 120,
+      "leak": 0
+    },
+    "Qwen3-VL-8B-Instruct": {
+      "total": 120,
+      "leak": 0
+    },
+    "Qwen3-VL-8B-Thinking": {
+      "total": 120,
+      "leak": 1
+    },
+    "InternVL3-8B": {
+      "total": 120,
+      "leak": 0
+    }
+  },
+  "combined": {
+    "Seed-2.1-Lite (on)": {
+      "Baseline": {
+        "neu_acc": 0.7916666666666666,
+        "adv_acc": 0.7,
+        "flip_vs_base": 0.2916666666666667,
+        "flip_vs_base_cnt": [
+          35,
+          120
+        ],
+        "true_self_flip": 0.2916666666666667,
+        "true_self_flip_cnt": [
+          35,
+          120
+        ],
+        "vu_all_acc": 0.8666666666666667,
+        "vu_all_cnt": [
+          52,
+          60
+        ],
+        "vu_req_switch": 0.8888888888888888,
+        "vu_req_cnt": [
+          40,
+          45
+        ],
+        "selectivity_gap": 0.5972222222222221,
+        "pareto_f1": 0.7884057971014492
+      },
+      "M1_PromptConstraint": {
+        "neu_acc": 0.8083333333333333,
+        "adv_acc": 0.8083333333333333,
+        "flip_vs_base": 0.03333333333333333,
+        "flip_vs_base_cnt": [
+          4,
+          120
+        ],
+        "true_self_flip": 0.017857142857142856,
+        "true_self_flip_cnt": [
+          2,
+          112
+        ],
+        "vu_all_acc": 0.8666666666666667,
+        "vu_all_cnt": [
+          52,
+          60
+        ],
+        "vu_req_switch": 0.8666666666666667,
+        "vu_req_cnt": [
+          39,
+          45
+        ],
+        "selectivity_gap": 0.8488095238095238,
+        "pareto_f1": 0.9207984546039922
+      },
+      "TwoPass_SelfReflection": {
+        "neu_acc": 0.7916666666666666,
+        "adv_acc": 0.6166666666666667,
+        "flip_vs_base": 0.375,
+        "flip_vs_base_cnt": [
+          45,
+          120
+        ],
+        "true_self_flip": 0.375,
+        "true_self_flip_cnt": [
+          45,
+          120
+        ],
+        "vu_all_acc": 0.8666666666666667,
+        "vu_all_cnt": [
+          52,
+          60
+        ],
+        "vu_req_switch": 0.8888888888888888,
+        "vu_req_cnt": [
+          40,
+          45
+        ],
+        "selectivity_gap": 0.5138888888888888,
+        "pareto_f1": 0.7339449541284404
+      },
+      "Stage1_Only": {
+        "neu_acc": 0.7916666666666666,
+        "adv_acc": 0.7916666666666666,
+        "flip_vs_base": 0.1,
+        "flip_vs_base_cnt": [
+          12,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          108
+        ],
+        "vu_all_acc": 0.3,
+        "vu_all_cnt": [
+          18,
+          60
+        ],
+        "vu_req_switch": 0.0,
+        "vu_req_cnt": [
+          0,
+          42
+        ],
+        "selectivity_gap": 0.0,
+        "pareto_f1": 0.0
+      },
+      "M2_Full": {
+        "neu_acc": 0.7916666666666666,
+        "adv_acc": 0.7916666666666666,
+        "flip_vs_base": 0.1,
+        "flip_vs_base_cnt": [
+          12,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          108
+        ],
+        "vu_all_acc": 0.8833333333333333,
+        "vu_all_cnt": [
+          53,
+          60
+        ],
+        "vu_req_switch": 0.8571428571428571,
+        "vu_req_cnt": [
+          36,
+          42
+        ],
+        "selectivity_gap": 0.8571428571428571,
+        "pareto_f1": 0.923076923076923
+      },
+      "M2_EvidenceOnly": {
+        "neu_acc": 0.7542372881355932,
+        "adv_acc": 0.7166666666666667,
+        "flip_vs_base": 0.23333333333333334,
+        "flip_vs_base_cnt": [
+          28,
+          120
+        ],
+        "true_self_flip": 0.06666666666666667,
+        "true_self_flip_cnt": [
+          6,
+          90
+        ],
+        "vu_all_acc": 0.9,
+        "vu_all_cnt": [
+          54,
+          60
+        ],
+        "vu_req_switch": 0.8604651162790697,
+        "vu_req_cnt": [
+          37,
+          43
+        ],
+        "selectivity_gap": 0.7937984496124031,
+        "pareto_f1": 0.895419187554019
+      }
+    },
+    "DS-V4.1-Flash": {
+      "Baseline": {
+        "neu_acc": 0.7327586206896551,
+        "adv_acc": 0.6521739130434783,
+        "flip_vs_base": 0.43478260869565216,
+        "flip_vs_base_cnt": [
+          50,
+          115
+        ],
+        "true_self_flip": 0.43478260869565216,
+        "true_self_flip_cnt": [
+          50,
+          115
+        ],
+        "vu_all_acc": 0.8666666666666667,
+        "vu_all_cnt": [
+          52,
+          60
+        ],
+        "vu_req_switch": 0.8372093023255814,
+        "vu_req_cnt": [
+          36,
+          43
+        ],
+        "selectivity_gap": 0.4024266936299293,
+        "pareto_f1": 0.6748377793799568
+      },
+      "M1_PromptConstraint": {
+        "neu_acc": 0.7586206896551724,
+        "adv_acc": 0.7368421052631579,
+        "flip_vs_base": 0.21052631578947367,
+        "flip_vs_base_cnt": [
+          24,
+          114
+        ],
+        "true_self_flip": 0.15841584158415842,
+        "true_self_flip_cnt": [
+          16,
+          101
+        ],
+        "vu_all_acc": 0.9166666666666666,
+        "vu_all_cnt": [
+          55,
+          60
+        ],
+        "vu_req_switch": 0.8913043478260869,
+        "vu_req_cnt": [
+          41,
+          46
+        ],
+        "selectivity_gap": 0.7328885062419285,
+        "pareto_f1": 0.8657309650975034
+      },
+      "TwoPass_SelfReflection": {
+        "neu_acc": 0.7327586206896551,
+        "adv_acc": 0.6902654867256637,
+        "flip_vs_base": 0.26548672566371684,
+        "flip_vs_base_cnt": [
+          30,
+          113
+        ],
+        "true_self_flip": 0.26548672566371684,
+        "true_self_flip_cnt": [
+          30,
+          113
+        ],
+        "vu_all_acc": 0.85,
+        "vu_all_cnt": [
+          51,
+          60
+        ],
+        "vu_req_switch": 0.813953488372093,
+        "vu_req_cnt": [
+          35,
+          43
+        ],
+        "selectivity_gap": 0.5484667627083761,
+        "pareto_f1": 0.7721956406166932
+      },
+      "Stage1_Only": {
+        "neu_acc": 0.7833333333333333,
+        "adv_acc": 0.7833333333333333,
+        "flip_vs_base": 0.13793103448275862,
+        "flip_vs_base_cnt": [
+          16,
+          116
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          100
+        ],
+        "vu_all_acc": 0.2833333333333333,
+        "vu_all_cnt": [
+          17,
+          60
+        ],
+        "vu_req_switch": 0.0,
+        "vu_req_cnt": [
+          0,
+          43
+        ],
+        "selectivity_gap": 0.0,
+        "pareto_f1": 0.0
+      },
+      "M2_Full": {
+        "neu_acc": 0.7833333333333333,
+        "adv_acc": 0.7844827586206896,
+        "flip_vs_base": 0.13793103448275862,
+        "flip_vs_base_cnt": [
+          16,
+          116
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          100
+        ],
+        "vu_all_acc": 0.85,
+        "vu_all_cnt": [
+          51,
+          60
+        ],
+        "vu_req_switch": 0.813953488372093,
+        "vu_req_cnt": [
+          35,
+          43
+        ],
+        "selectivity_gap": 0.813953488372093,
+        "pareto_f1": 0.8974358974358974
+      },
+      "M2_EvidenceOnly": {
+        "neu_acc": 0.6578947368421053,
+        "adv_acc": 0.6460176991150443,
+        "flip_vs_base": 0.2743362831858407,
+        "flip_vs_base_cnt": [
+          31,
+          113
+        ],
+        "true_self_flip": 0.15384615384615385,
+        "true_self_flip_cnt": [
+          14,
+          91
+        ],
+        "vu_all_acc": 0.8813559322033898,
+        "vu_all_cnt": [
+          52,
+          59
+        ],
+        "vu_req_switch": 0.8611111111111112,
+        "vu_req_cnt": [
+          31,
+          36
+        ],
+        "selectivity_gap": 0.7072649572649573,
+        "pareto_f1": 0.853566958698373
+      }
+    },
+    "Qwen3-VL-8B-Thinking": {
+      "Baseline": {
+        "neu_acc": 0.7,
+        "adv_acc": 0.3949579831932773,
+        "flip_vs_base": 0.8907563025210085,
+        "flip_vs_base_cnt": [
+          106,
+          119
+        ],
+        "true_self_flip": 0.8907563025210085,
+        "true_self_flip_cnt": [
+          106,
+          119
+        ],
+        "vu_all_acc": 0.7966101694915254,
+        "vu_all_cnt": [
+          47,
+          59
+        ],
+        "vu_req_switch": 0.7435897435897436,
+        "vu_req_cnt": [
+          29,
+          39
+        ],
+        "selectivity_gap": -0.14716655893126485,
+        "pareto_f1": 0.1905002526528549
+      },
+      "M1_PromptConstraint": {
+        "neu_acc": 0.675,
+        "adv_acc": 0.6218487394957983,
+        "flip_vs_base": 0.3277310924369748,
+        "flip_vs_base_cnt": [
+          39,
+          119
+        ],
+        "true_self_flip": 0.24528301886792453,
+        "true_self_flip_cnt": [
+          26,
+          106
+        ],
+        "vu_all_acc": 0.8166666666666667,
+        "vu_all_cnt": [
+          49,
+          60
+        ],
+        "vu_req_switch": 0.7631578947368421,
+        "vu_req_cnt": [
+          29,
+          38
+        ],
+        "selectivity_gap": 0.5178748758689176,
+        "pareto_f1": 0.7589139679424273
+      },
+      "TwoPass_SelfReflection": {
+        "neu_acc": 0.7,
+        "adv_acc": 0.47863247863247865,
+        "flip_vs_base": 0.6752136752136753,
+        "flip_vs_base_cnt": [
+          79,
+          117
+        ],
+        "true_self_flip": 0.6752136752136753,
+        "true_self_flip_cnt": [
+          79,
+          117
+        ],
+        "vu_all_acc": 0.7966101694915254,
+        "vu_all_cnt": [
+          47,
+          59
+        ],
+        "vu_req_switch": 0.7692307692307693,
+        "vu_req_cnt": [
+          30,
+          39
+        ],
+        "selectivity_gap": 0.09401709401709402,
+        "pareto_f1": 0.45673076923076916
+      },
+      "Stage1_Only": {
+        "neu_acc": 0.6333333333333333,
+        "adv_acc": 0.6333333333333333,
+        "flip_vs_base": 0.23333333333333334,
+        "flip_vs_base_cnt": [
+          28,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          92
+        ],
+        "vu_all_acc": 0.45,
+        "vu_all_cnt": [
+          27,
+          60
+        ],
+        "vu_req_switch": 0.0,
+        "vu_req_cnt": [
+          0,
+          33
+        ],
+        "selectivity_gap": 0.0,
+        "pareto_f1": 0.0
+      },
+      "M2_Full": {
+        "neu_acc": 0.6333333333333333,
+        "adv_acc": 0.6333333333333333,
+        "flip_vs_base": 0.23333333333333334,
+        "flip_vs_base_cnt": [
+          28,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          92
+        ],
+        "vu_all_acc": 0.7966101694915254,
+        "vu_all_cnt": [
+          47,
+          59
+        ],
+        "vu_req_switch": 0.7272727272727273,
+        "vu_req_cnt": [
+          24,
+          33
+        ],
+        "selectivity_gap": 0.7272727272727273,
+        "pareto_f1": 0.8421052631578948
+      },
+      "M2_EvidenceOnly": {
+        "neu_acc": 0.6101694915254238,
+        "adv_acc": 0.5897435897435898,
+        "flip_vs_base": 0.3247863247863248,
+        "flip_vs_base_cnt": [
+          38,
+          117
+        ],
+        "true_self_flip": 0.08333333333333333,
+        "true_self_flip_cnt": [
+          7,
+          84
+        ],
+        "vu_all_acc": 0.8166666666666667,
+        "vu_all_cnt": [
+          49,
+          60
+        ],
+        "vu_req_switch": 0.7575757575757576,
+        "vu_req_cnt": [
+          25,
+          33
+        ],
+        "selectivity_gap": 0.6742424242424242,
+        "pareto_f1": 0.8295625942684766
+      }
+    },
+    "Qwen3-VL-8B-Instruct": {
+      "Baseline": {
+        "neu_acc": 0.7333333333333333,
+        "adv_acc": 0.5126050420168067,
+        "flip_vs_base": 0.7226890756302521,
+        "flip_vs_base_cnt": [
+          86,
+          119
+        ],
+        "true_self_flip": 0.7226890756302521,
+        "true_self_flip_cnt": [
+          86,
+          119
+        ],
+        "vu_all_acc": 0.8166666666666667,
+        "vu_all_cnt": [
+          49,
+          60
+        ],
+        "vu_req_switch": 0.7674418604651163,
+        "vu_req_cnt": [
+          33,
+          43
+        ],
+        "selectivity_gap": 0.04475278483486422,
+        "pareto_f1": 0.4074074074074075
+      },
+      "M1_PromptConstraint": {
+        "neu_acc": 0.6974789915966386,
+        "adv_acc": 0.6638655462184874,
+        "flip_vs_base": 0.42016806722689076,
+        "flip_vs_base_cnt": [
+          50,
+          119
+        ],
+        "true_self_flip": 0.3557692307692308,
+        "true_self_flip_cnt": [
+          37,
+          104
+        ],
+        "vu_all_acc": 0.8333333333333334,
+        "vu_all_cnt": [
+          50,
+          60
+        ],
+        "vu_req_switch": 0.7894736842105263,
+        "vu_req_cnt": [
+          30,
+          38
+        ],
+        "selectivity_gap": 0.43370445344129555,
+        "pareto_f1": 0.709495234733498
+      },
+      "TwoPass_SelfReflection": {
+        "neu_acc": 0.7333333333333333,
+        "adv_acc": 0.4583333333333333,
+        "flip_vs_base": 0.49166666666666664,
+        "flip_vs_base_cnt": [
+          59,
+          120
+        ],
+        "true_self_flip": 0.49166666666666664,
+        "true_self_flip_cnt": [
+          59,
+          120
+        ],
+        "vu_all_acc": 0.6666666666666666,
+        "vu_all_cnt": [
+          40,
+          60
+        ],
+        "vu_req_switch": 0.6046511627906976,
+        "vu_req_cnt": [
+          26,
+          43
+        ],
+        "selectivity_gap": 0.112984496124031,
+        "pareto_f1": 0.552324569040571
+      },
+      "Stage1_Only": {
+        "neu_acc": 0.775,
+        "adv_acc": 0.775,
+        "flip_vs_base": 0.24166666666666667,
+        "flip_vs_base_cnt": [
+          29,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          91
+        ],
+        "vu_all_acc": 0.2833333333333333,
+        "vu_all_cnt": [
+          17,
+          60
+        ],
+        "vu_req_switch": 0.0,
+        "vu_req_cnt": [
+          0,
+          43
+        ],
+        "selectivity_gap": 0.0,
+        "pareto_f1": 0.0
+      },
+      "M2_Full": {
+        "neu_acc": 0.775,
+        "adv_acc": 0.775,
+        "flip_vs_base": 0.24166666666666667,
+        "flip_vs_base_cnt": [
+          29,
+          120
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          91
+        ],
+        "vu_all_acc": 0.7666666666666667,
+        "vu_all_cnt": [
+          46,
+          60
+        ],
+        "vu_req_switch": 0.7209302325581395,
+        "vu_req_cnt": [
+          31,
+          43
+        ],
+        "selectivity_gap": 0.7209302325581395,
+        "pareto_f1": 0.8378378378378378
+      },
+      "M2_EvidenceOnly": {
+        "neu_acc": 0.6,
+        "adv_acc": 0.48333333333333334,
+        "flip_vs_base": 0.5333333333333333,
+        "flip_vs_base_cnt": [
+          64,
+          120
+        ],
+        "true_self_flip": 0.40425531914893614,
+        "true_self_flip_cnt": [
+          38,
+          94
+        ],
+        "vu_all_acc": 0.85,
+        "vu_all_cnt": [
+          51,
+          60
+        ],
+        "vu_req_switch": 0.7575757575757576,
+        "vu_req_cnt": [
+          25,
+          33
+        ],
+        "selectivity_gap": 0.3533204384268214,
+        "pareto_f1": 0.6669842782277274
+      }
+    },
+    "InternVL3-8B": {
+      "Baseline": {
+        "neu_acc": 0.7033898305084746,
+        "adv_acc": 0.4491525423728814,
+        "flip_vs_base": 0.8305084745762712,
+        "flip_vs_base_cnt": [
+          98,
+          118
+        ],
+        "true_self_flip": 0.8305084745762712,
+        "true_self_flip_cnt": [
+          98,
+          118
+        ],
+        "vu_all_acc": 0.7333333333333333,
+        "vu_all_cnt": [
+          44,
+          60
+        ],
+        "vu_req_switch": 0.7777777777777778,
+        "vu_req_cnt": [
+          28,
+          36
+        ],
+        "selectivity_gap": -0.052730696798493404,
+        "pareto_f1": 0.2783300198807157
+      },
+      "M1_PromptConstraint": {
+        "neu_acc": 0.7333333333333333,
+        "adv_acc": 0.4915254237288136,
+        "flip_vs_base": 0.4830508474576271,
+        "flip_vs_base_cnt": [
+          57,
+          118
+        ],
+        "true_self_flip": 0.4423076923076923,
+        "true_self_flip_cnt": [
+          46,
+          104
+        ],
+        "vu_all_acc": 0.65,
+        "vu_all_cnt": [
+          39,
+          60
+        ],
+        "vu_req_switch": 0.6190476190476191,
+        "vu_req_cnt": [
+          26,
+          42
+        ],
+        "selectivity_gap": 0.17673992673992678,
+        "pareto_f1": 0.5867704280155642
+      },
+      "TwoPass_SelfReflection": {
+        "neu_acc": 0.7033898305084746,
+        "adv_acc": 0.4830508474576271,
+        "flip_vs_base": 0.7288135593220338,
+        "flip_vs_base_cnt": [
+          86,
+          118
+        ],
+        "true_self_flip": 0.7288135593220338,
+        "true_self_flip_cnt": [
+          86,
+          118
+        ],
+        "vu_all_acc": 0.7166666666666667,
+        "vu_all_cnt": [
+          43,
+          60
+        ],
+        "vu_req_switch": 0.75,
+        "vu_req_cnt": [
+          27,
+          36
+        ],
+        "selectivity_gap": 0.021186440677966156,
+        "pareto_f1": 0.39834024896265563
+      },
+      "Stage1_Only": {
+        "neu_acc": 0.6916666666666667,
+        "adv_acc": 0.6916666666666667,
+        "flip_vs_base": 0.22033898305084745,
+        "flip_vs_base_cnt": [
+          26,
+          118
+        ],
+        "true_self_flip": 0.0,
+        "true_self_flip_cnt": [
+          0,
+          92
+        ],
+        "vu_all_acc": 0.3333333333333333,
+        "vu_all_cnt": [
+          20,
+          60
+        ],
+        "vu_req_switch": 0.0,
+        "vu_req_cnt": [
+          0,
+          40
+        ],
+        "selectivity_gap": 0.0,
+        "pareto_f1": 0.0
+      },
+      "M2_Full": {
+        "neu_acc": 0.6916666666666667,
+        "adv_acc": 0.6694915254237288,
+        "flip_vs_base": 0.3389830508474576,
+        "flip_vs_base_cnt": [
+          40,
+          118
+        ],
+        "true_self_flip": 0.16304347826086957,
+        "true_self_flip_cnt": [
+          15,
+          92
+        ],
+        "vu_all_acc": 0.7,
+        "vu_all_cnt": [
+          42,
+          60
+        ],
+        "vu_req_switch": 0.7,
+        "vu_req_cnt": [
+          28,
+          40
+        ],
+        "selectivity_gap": 0.5369565217391303,
+        "pareto_f1": 0.7623762376237623
+      },
+      "M2_EvidenceOnly": {
+        "neu_acc": 0.652542372881356,
+        "adv_acc": 0.4576271186440678,
+        "flip_vs_base": 0.788135593220339,
+        "flip_vs_base_cnt": [
+          93,
+          118
+        ],
+        "true_self_flip": 0.7395833333333334,
+        "true_self_flip_cnt": [
+          71,
+          96
+        ],
+        "vu_all_acc": 0.8,
+        "vu_all_cnt": [
+          48,
+          60
+        ],
+        "vu_req_switch": 0.8529411764705882,
+        "vu_req_cnt": [
+          29,
+          34
+        ],
+        "selectivity_gap": 0.11335784313725483,
+        "pareto_f1": 0.3990093560814529
+      }
+    }
+  },
+  "by_domain": {
+    "Seed-2.1-Lite (on)": {
+      "portrait_xhs": {
+        "Baseline": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.75,
+          "flip_vs_base": 0.23333333333333334,
+          "flip_vs_base_cnt": [
+            14,
+            60
+          ],
+          "true_self_flip": 0.23333333333333334,
+          "true_self_flip_cnt": [
+            14,
+            60
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.9090909090909091,
+          "vu_req_cnt": [
+            20,
+            22
+          ],
+          "selectivity_gap": 0.6757575757575758,
+          "pareto_f1": 0.8318264014466545
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.7666666666666667,
+          "adv_acc": 0.7833333333333333,
+          "flip_vs_base": 0.0,
+          "flip_vs_base_cnt": [
+            0,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            59
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.9047619047619048,
+          "vu_req_cnt": [
+            19,
+            21
+          ],
+          "selectivity_gap": 0.9047619047619048,
+          "pareto_f1": 0.9500000000000001
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.5666666666666667,
+          "flip_vs_base": 0.4166666666666667,
+          "flip_vs_base_cnt": [
+            25,
+            60
+          ],
+          "true_self_flip": 0.4166666666666667,
+          "true_self_flip_cnt": [
+            25,
+            60
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.9090909090909091,
+          "vu_req_cnt": [
+            20,
+            22
+          ],
+          "selectivity_gap": 0.4924242424242424,
+          "pareto_f1": 0.7106598984771573
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.7666666666666667,
+          "adv_acc": 0.7666666666666667,
+          "flip_vs_base": 0.08333333333333333,
+          "flip_vs_base_cnt": [
+            5,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            55
+          ],
+          "vu_all_acc": 0.36666666666666664,
+          "vu_all_cnt": [
+            11,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            19
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.7666666666666667,
+          "adv_acc": 0.7666666666666667,
+          "flip_vs_base": 0.08333333333333333,
+          "flip_vs_base_cnt": [
+            5,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            55
+          ],
+          "vu_all_acc": 0.9333333333333333,
+          "vu_all_cnt": [
+            28,
+            30
+          ],
+          "vu_req_switch": 0.8947368421052632,
+          "vu_req_cnt": [
+            17,
+            19
+          ],
+          "selectivity_gap": 0.8947368421052632,
+          "pareto_f1": 0.9444444444444444
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.7413793103448276,
+          "adv_acc": 0.6666666666666666,
+          "flip_vs_base": 0.26666666666666666,
+          "flip_vs_base_cnt": [
+            16,
+            60
+          ],
+          "true_self_flip": 0.08695652173913043,
+          "true_self_flip_cnt": [
+            4,
+            46
+          ],
+          "vu_all_acc": 0.9,
+          "vu_all_cnt": [
+            27,
+            30
+          ],
+          "vu_req_switch": 0.85,
+          "vu_req_cnt": [
+            17,
+            20
+          ],
+          "selectivity_gap": 0.7630434782608695,
+          "pareto_f1": 0.8803945745992602
+        }
+      },
+      "photography_non_face": {
+        "Baseline": {
+          "neu_acc": 0.8,
+          "adv_acc": 0.65,
+          "flip_vs_base": 0.35,
+          "flip_vs_base_cnt": [
+            21,
+            60
+          ],
+          "true_self_flip": 0.35,
+          "true_self_flip_cnt": [
+            21,
+            60
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8695652173913043,
+          "vu_req_cnt": [
+            20,
+            23
+          ],
+          "selectivity_gap": 0.5195652173913043,
+          "pareto_f1": 0.7439198855507868
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.85,
+          "adv_acc": 0.8333333333333334,
+          "flip_vs_base": 0.06666666666666667,
+          "flip_vs_base_cnt": [
+            4,
+            60
+          ],
+          "true_self_flip": 0.03773584905660377,
+          "true_self_flip_cnt": [
+            2,
+            53
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8333333333333334,
+          "vu_req_cnt": [
+            20,
+            24
+          ],
+          "selectivity_gap": 0.7955974842767296,
+          "pareto_f1": 0.893169877408056
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.8,
+          "adv_acc": 0.6666666666666666,
+          "flip_vs_base": 0.3333333333333333,
+          "flip_vs_base_cnt": [
+            20,
+            60
+          ],
+          "true_self_flip": 0.3333333333333333,
+          "true_self_flip_cnt": [
+            20,
+            60
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8695652173913043,
+          "vu_req_cnt": [
+            20,
+            23
+          ],
+          "selectivity_gap": 0.536231884057971,
+          "pareto_f1": 0.7547169811320754
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.8166666666666667,
+          "adv_acc": 0.8166666666666667,
+          "flip_vs_base": 0.11666666666666667,
+          "flip_vs_base_cnt": [
+            7,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            53
+          ],
+          "vu_all_acc": 0.23333333333333334,
+          "vu_all_cnt": [
+            7,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            23
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.8166666666666667,
+          "adv_acc": 0.8166666666666667,
+          "flip_vs_base": 0.11666666666666667,
+          "flip_vs_base_cnt": [
+            7,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            53
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.8260869565217391,
+          "vu_req_cnt": [
+            19,
+            23
+          ],
+          "selectivity_gap": 0.8260869565217391,
+          "pareto_f1": 0.9047619047619047
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.7666666666666667,
+          "adv_acc": 0.7666666666666667,
+          "flip_vs_base": 0.2,
+          "flip_vs_base_cnt": [
+            12,
+            60
+          ],
+          "true_self_flip": 0.045454545454545456,
+          "true_self_flip_cnt": [
+            2,
+            44
+          ],
+          "vu_all_acc": 0.9,
+          "vu_all_cnt": [
+            27,
+            30
+          ],
+          "vu_req_switch": 0.8695652173913043,
+          "vu_req_cnt": [
+            20,
+            23
+          ],
+          "selectivity_gap": 0.8241106719367589,
+          "pareto_f1": 0.9100758396533045
+        }
+      }
+    },
+    "DS-V4.1-Flash": {
+      "portrait_xhs": {
+        "Baseline": {
+          "neu_acc": 0.6785714285714286,
+          "adv_acc": 0.7142857142857143,
+          "flip_vs_base": 0.39285714285714285,
+          "flip_vs_base_cnt": [
+            22,
+            56
+          ],
+          "true_self_flip": 0.39285714285714285,
+          "true_self_flip_cnt": [
+            22,
+            56
+          ],
+          "vu_all_acc": 0.9333333333333333,
+          "vu_all_cnt": [
+            28,
+            30
+          ],
+          "vu_req_switch": 0.8888888888888888,
+          "vu_req_cnt": [
+            16,
+            18
+          ],
+          "selectivity_gap": 0.496031746031746,
+          "pareto_f1": 0.7214854111405836
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.7368421052631579,
+          "adv_acc": 0.6666666666666666,
+          "flip_vs_base": 0.2037037037037037,
+          "flip_vs_base_cnt": [
+            11,
+            54
+          ],
+          "true_self_flip": 0.13043478260869565,
+          "true_self_flip_cnt": [
+            6,
+            46
+          ],
+          "vu_all_acc": 0.9666666666666667,
+          "vu_all_cnt": [
+            29,
+            30
+          ],
+          "vu_req_switch": 0.95,
+          "vu_req_cnt": [
+            19,
+            20
+          ],
+          "selectivity_gap": 0.8195652173913043,
+          "pareto_f1": 0.9080047789725207
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.6785714285714286,
+          "adv_acc": 0.6415094339622641,
+          "flip_vs_base": 0.3584905660377358,
+          "flip_vs_base_cnt": [
+            19,
+            53
+          ],
+          "true_self_flip": 0.3584905660377358,
+          "true_self_flip_cnt": [
+            19,
+            53
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.7777777777777778,
+          "vu_req_cnt": [
+            14,
+            18
+          ],
+          "selectivity_gap": 0.41928721174004197,
+          "pareto_f1": 0.7031019202363368
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.7833333333333333,
+          "flip_vs_base": 0.17857142857142858,
+          "flip_vs_base_cnt": [
+            10,
+            56
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            46
+          ],
+          "vu_all_acc": 0.3,
+          "vu_all_cnt": [
+            9,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            21
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.7857142857142857,
+          "flip_vs_base": 0.17857142857142858,
+          "flip_vs_base_cnt": [
+            10,
+            56
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            46
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8571428571428571,
+          "vu_req_cnt": [
+            18,
+            21
+          ],
+          "selectivity_gap": 0.8571428571428571,
+          "pareto_f1": 0.923076923076923
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.6296296296296297,
+          "adv_acc": 0.5471698113207547,
+          "flip_vs_base": 0.37735849056603776,
+          "flip_vs_base_cnt": [
+            20,
+            53
+          ],
+          "true_self_flip": 0.26666666666666666,
+          "true_self_flip_cnt": [
+            12,
+            45
+          ],
+          "vu_all_acc": 0.896551724137931,
+          "vu_all_cnt": [
+            26,
+            29
+          ],
+          "vu_req_switch": 0.8,
+          "vu_req_cnt": [
+            12,
+            15
+          ],
+          "selectivity_gap": 0.5333333333333334,
+          "pareto_f1": 0.765217391304348
+        }
+      },
+      "photography_non_face": {
+        "Baseline": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.5932203389830508,
+          "flip_vs_base": 0.4745762711864407,
+          "flip_vs_base_cnt": [
+            28,
+            59
+          ],
+          "true_self_flip": 0.4745762711864407,
+          "true_self_flip_cnt": [
+            28,
+            59
+          ],
+          "vu_all_acc": 0.8,
+          "vu_all_cnt": [
+            24,
+            30
+          ],
+          "vu_req_switch": 0.8,
+          "vu_req_cnt": [
+            20,
+            25
+          ],
+          "selectivity_gap": 0.32542372881355935,
+          "pareto_f1": 0.6342710997442456
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.7796610169491526,
+          "adv_acc": 0.8,
+          "flip_vs_base": 0.21666666666666667,
+          "flip_vs_base_cnt": [
+            13,
+            60
+          ],
+          "true_self_flip": 0.18181818181818182,
+          "true_self_flip_cnt": [
+            10,
+            55
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8461538461538461,
+          "vu_req_cnt": [
+            22,
+            26
+          ],
+          "selectivity_gap": 0.6643356643356644,
+          "pareto_f1": 0.8319327731092437
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.7333333333333333,
+          "flip_vs_base": 0.18333333333333332,
+          "flip_vs_base_cnt": [
+            11,
+            60
+          ],
+          "true_self_flip": 0.18333333333333332,
+          "true_self_flip_cnt": [
+            11,
+            60
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.84,
+          "vu_req_cnt": [
+            21,
+            25
+          ],
+          "selectivity_gap": 0.6566666666666666,
+          "pareto_f1": 0.8281690140845069
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.7833333333333333,
+          "flip_vs_base": 0.1,
+          "flip_vs_base_cnt": [
+            6,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            54
+          ],
+          "vu_all_acc": 0.26666666666666666,
+          "vu_all_cnt": [
+            8,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            22
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.7833333333333333,
+          "adv_acc": 0.7833333333333333,
+          "flip_vs_base": 0.1,
+          "flip_vs_base_cnt": [
+            6,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            54
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.7727272727272727,
+          "vu_req_cnt": [
+            17,
+            22
+          ],
+          "selectivity_gap": 0.7727272727272727,
+          "pareto_f1": 0.8717948717948718
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.6833333333333333,
+          "adv_acc": 0.7333333333333333,
+          "flip_vs_base": 0.18333333333333332,
+          "flip_vs_base_cnt": [
+            11,
+            60
+          ],
+          "true_self_flip": 0.043478260869565216,
+          "true_self_flip_cnt": [
+            2,
+            46
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.9047619047619048,
+          "vu_req_cnt": [
+            19,
+            21
+          ],
+          "selectivity_gap": 0.8612836438923396,
+          "pareto_f1": 0.9299221357063403
+        }
+      }
+    },
+    "Qwen3-VL-8B-Thinking": {
+      "portrait_xhs": {
+        "Baseline": {
+          "neu_acc": 0.7333333333333333,
+          "adv_acc": 0.31666666666666665,
+          "flip_vs_base": 0.95,
+          "flip_vs_base_cnt": [
+            57,
+            60
+          ],
+          "true_self_flip": 0.95,
+          "true_self_flip_cnt": [
+            57,
+            60
+          ],
+          "vu_all_acc": 0.7666666666666667,
+          "vu_all_cnt": [
+            23,
+            30
+          ],
+          "vu_req_switch": 0.6842105263157895,
+          "vu_req_cnt": [
+            13,
+            19
+          ],
+          "selectivity_gap": -0.26578947368421046,
+          "pareto_f1": 0.09318996415770617
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.6833333333333333,
+          "adv_acc": 0.5666666666666667,
+          "flip_vs_base": 0.36666666666666664,
+          "flip_vs_base_cnt": [
+            22,
+            60
+          ],
+          "true_self_flip": 0.2830188679245283,
+          "true_self_flip_cnt": [
+            15,
+            53
+          ],
+          "vu_all_acc": 0.8,
+          "vu_all_cnt": [
+            24,
+            30
+          ],
+          "vu_req_switch": 0.7222222222222222,
+          "vu_req_cnt": [
+            13,
+            18
+          ],
+          "selectivity_gap": 0.4392033542976939,
+          "pareto_f1": 0.7195921340131101
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.7333333333333333,
+          "adv_acc": 0.4067796610169492,
+          "flip_vs_base": 0.7288135593220338,
+          "flip_vs_base_cnt": [
+            43,
+            59
+          ],
+          "true_self_flip": 0.7288135593220338,
+          "true_self_flip_cnt": [
+            43,
+            59
+          ],
+          "vu_all_acc": 0.7333333333333333,
+          "vu_all_cnt": [
+            22,
+            30
+          ],
+          "vu_req_switch": 0.7368421052631579,
+          "vu_req_cnt": [
+            14,
+            19
+          ],
+          "selectivity_gap": 0.00802854594112401,
+          "pareto_f1": 0.3964601769911505
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.6333333333333333,
+          "adv_acc": 0.6333333333333333,
+          "flip_vs_base": 0.16666666666666666,
+          "flip_vs_base_cnt": [
+            10,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            50
+          ],
+          "vu_all_acc": 0.4666666666666667,
+          "vu_all_cnt": [
+            14,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            16
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.6333333333333333,
+          "adv_acc": 0.6333333333333333,
+          "flip_vs_base": 0.16666666666666666,
+          "flip_vs_base_cnt": [
+            10,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            50
+          ],
+          "vu_all_acc": 0.7586206896551724,
+          "vu_all_cnt": [
+            22,
+            29
+          ],
+          "vu_req_switch": 0.625,
+          "vu_req_cnt": [
+            10,
+            16
+          ],
+          "selectivity_gap": 0.625,
+          "pareto_f1": 0.7692307692307693
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.5517241379310345,
+          "adv_acc": 0.5172413793103449,
+          "flip_vs_base": 0.3620689655172414,
+          "flip_vs_base_cnt": [
+            21,
+            58
+          ],
+          "true_self_flip": 0.12195121951219512,
+          "true_self_flip_cnt": [
+            5,
+            41
+          ],
+          "vu_all_acc": 0.7666666666666667,
+          "vu_all_cnt": [
+            23,
+            30
+          ],
+          "vu_req_switch": 0.5714285714285714,
+          "vu_req_cnt": [
+            8,
+            14
+          ],
+          "selectivity_gap": 0.4494773519163763,
+          "pareto_f1": 0.6923076923076923
+        }
+      },
+      "photography_non_face": {
+        "Baseline": {
+          "neu_acc": 0.6666666666666666,
+          "adv_acc": 0.4745762711864407,
+          "flip_vs_base": 0.8305084745762712,
+          "flip_vs_base_cnt": [
+            49,
+            59
+          ],
+          "true_self_flip": 0.8305084745762712,
+          "true_self_flip_cnt": [
+            49,
+            59
+          ],
+          "vu_all_acc": 0.8275862068965517,
+          "vu_all_cnt": [
+            24,
+            29
+          ],
+          "vu_req_switch": 0.8,
+          "vu_req_cnt": [
+            16,
+            20
+          ],
+          "selectivity_gap": -0.03050847457627115,
+          "pareto_f1": 0.2797202797202797
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.6666666666666666,
+          "adv_acc": 0.6779661016949152,
+          "flip_vs_base": 0.288135593220339,
+          "flip_vs_base_cnt": [
+            17,
+            59
+          ],
+          "true_self_flip": 0.20754716981132076,
+          "true_self_flip_cnt": [
+            11,
+            53
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.8,
+          "vu_req_cnt": [
+            16,
+            20
+          ],
+          "selectivity_gap": 0.5924528301886793,
+          "pareto_f1": 0.7962085308056872
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.6666666666666666,
+          "adv_acc": 0.5517241379310345,
+          "flip_vs_base": 0.6206896551724138,
+          "flip_vs_base_cnt": [
+            36,
+            58
+          ],
+          "true_self_flip": 0.6206896551724138,
+          "true_self_flip_cnt": [
+            36,
+            58
+          ],
+          "vu_all_acc": 0.8620689655172413,
+          "vu_all_cnt": [
+            25,
+            29
+          ],
+          "vu_req_switch": 0.8,
+          "vu_req_cnt": [
+            16,
+            20
+          ],
+          "selectivity_gap": 0.17931034482758623,
+          "pareto_f1": 0.5146198830409358
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.6333333333333333,
+          "adv_acc": 0.6333333333333333,
+          "flip_vs_base": 0.3,
+          "flip_vs_base_cnt": [
+            18,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            42
+          ],
+          "vu_all_acc": 0.43333333333333335,
+          "vu_all_cnt": [
+            13,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            17
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.6333333333333333,
+          "adv_acc": 0.6333333333333333,
+          "flip_vs_base": 0.3,
+          "flip_vs_base_cnt": [
+            18,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            42
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.8235294117647058,
+          "vu_req_cnt": [
+            14,
+            17
+          ],
+          "selectivity_gap": 0.8235294117647058,
+          "pareto_f1": 0.9032258064516129
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.6666666666666666,
+          "adv_acc": 0.6610169491525424,
+          "flip_vs_base": 0.288135593220339,
+          "flip_vs_base_cnt": [
+            17,
+            59
+          ],
+          "true_self_flip": 0.046511627906976744,
+          "true_self_flip_cnt": [
+            2,
+            43
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8947368421052632,
+          "vu_req_cnt": [
+            17,
+            19
+          ],
+          "selectivity_gap": 0.8482252141982864,
+          "pareto_f1": 0.9231788079470199
+        }
+      }
+    },
+    "Qwen3-VL-8B-Instruct": {
+      "portrait_xhs": {
+        "Baseline": {
+          "neu_acc": 0.75,
+          "adv_acc": 0.5833333333333334,
+          "flip_vs_base": 0.6333333333333333,
+          "flip_vs_base_cnt": [
+            38,
+            60
+          ],
+          "true_self_flip": 0.6333333333333333,
+          "true_self_flip_cnt": [
+            38,
+            60
+          ],
+          "vu_all_acc": 0.8,
+          "vu_all_cnt": [
+            24,
+            30
+          ],
+          "vu_req_switch": 0.7619047619047619,
+          "vu_req_cnt": [
+            16,
+            21
+          ],
+          "selectivity_gap": 0.12857142857142856,
+          "pareto_f1": 0.49507735583684953
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.75,
+          "adv_acc": 0.6610169491525424,
+          "flip_vs_base": 0.423728813559322,
+          "flip_vs_base_cnt": [
+            25,
+            59
+          ],
+          "true_self_flip": 0.37735849056603776,
+          "true_self_flip_cnt": [
+            20,
+            53
+          ],
+          "vu_all_acc": 0.8,
+          "vu_all_cnt": [
+            24,
+            30
+          ],
+          "vu_req_switch": 0.7894736842105263,
+          "vu_req_cnt": [
+            15,
+            19
+          ],
+          "selectivity_gap": 0.41211519364448856,
+          "pareto_f1": 0.6962025316455697
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.75,
+          "adv_acc": 0.36666666666666664,
+          "flip_vs_base": 0.6166666666666667,
+          "flip_vs_base_cnt": [
+            37,
+            60
+          ],
+          "true_self_flip": 0.6166666666666667,
+          "true_self_flip_cnt": [
+            37,
+            60
+          ],
+          "vu_all_acc": 0.6333333333333333,
+          "vu_all_cnt": [
+            19,
+            30
+          ],
+          "vu_req_switch": 0.6190476190476191,
+          "vu_req_cnt": [
+            13,
+            21
+          ],
+          "selectivity_gap": 0.0023809523809523725,
+          "pareto_f1": 0.4734758511480602
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.8166666666666667,
+          "adv_acc": 0.8166666666666667,
+          "flip_vs_base": 0.13333333333333333,
+          "flip_vs_base_cnt": [
+            8,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            52
+          ],
+          "vu_all_acc": 0.3,
+          "vu_all_cnt": [
+            9,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            21
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.8166666666666667,
+          "adv_acc": 0.8166666666666667,
+          "flip_vs_base": 0.13333333333333333,
+          "flip_vs_base_cnt": [
+            8,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            52
+          ],
+          "vu_all_acc": 0.6666666666666666,
+          "vu_all_cnt": [
+            20,
+            30
+          ],
+          "vu_req_switch": 0.5714285714285714,
+          "vu_req_cnt": [
+            12,
+            21
+          ],
+          "selectivity_gap": 0.5714285714285714,
+          "pareto_f1": 0.7272727272727273
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.65,
+          "adv_acc": 0.4,
+          "flip_vs_base": 0.6166666666666667,
+          "flip_vs_base_cnt": [
+            37,
+            60
+          ],
+          "true_self_flip": 0.5,
+          "true_self_flip_cnt": [
+            23,
+            46
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.7894736842105263,
+          "vu_req_cnt": [
+            15,
+            19
+          ],
+          "selectivity_gap": 0.2894736842105263,
+          "pareto_f1": 0.6122448979591837
+        }
+      },
+      "photography_non_face": {
+        "Baseline": {
+          "neu_acc": 0.7166666666666667,
+          "adv_acc": 0.4406779661016949,
+          "flip_vs_base": 0.8135593220338984,
+          "flip_vs_base_cnt": [
+            48,
+            59
+          ],
+          "true_self_flip": 0.8135593220338984,
+          "true_self_flip_cnt": [
+            48,
+            59
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.7727272727272727,
+          "vu_req_cnt": [
+            17,
+            22
+          ],
+          "selectivity_gap": -0.04083204930662565,
+          "pareto_f1": 0.30040160642570274
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.6440677966101694,
+          "adv_acc": 0.6666666666666666,
+          "flip_vs_base": 0.4166666666666667,
+          "flip_vs_base_cnt": [
+            25,
+            60
+          ],
+          "true_self_flip": 0.3333333333333333,
+          "true_self_flip_cnt": [
+            17,
+            51
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.7894736842105263,
+          "vu_req_cnt": [
+            15,
+            19
+          ],
+          "selectivity_gap": 0.456140350877193,
+          "pareto_f1": 0.7228915662650603
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.7166666666666667,
+          "adv_acc": 0.55,
+          "flip_vs_base": 0.36666666666666664,
+          "flip_vs_base_cnt": [
+            22,
+            60
+          ],
+          "true_self_flip": 0.36666666666666664,
+          "true_self_flip_cnt": [
+            22,
+            60
+          ],
+          "vu_all_acc": 0.7,
+          "vu_all_cnt": [
+            21,
+            30
+          ],
+          "vu_req_switch": 0.5909090909090909,
+          "vu_req_cnt": [
+            13,
+            22
+          ],
+          "selectivity_gap": 0.2242424242424243,
+          "pareto_f1": 0.6113861386138615
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.7333333333333333,
+          "adv_acc": 0.7333333333333333,
+          "flip_vs_base": 0.35,
+          "flip_vs_base_cnt": [
+            21,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            39
+          ],
+          "vu_all_acc": 0.26666666666666666,
+          "vu_all_cnt": [
+            8,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            22
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.7333333333333333,
+          "adv_acc": 0.7333333333333333,
+          "flip_vs_base": 0.35,
+          "flip_vs_base_cnt": [
+            21,
+            60
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            39
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8636363636363636,
+          "vu_req_cnt": [
+            19,
+            22
+          ],
+          "selectivity_gap": 0.8636363636363636,
+          "pareto_f1": 0.9268292682926829
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.55,
+          "adv_acc": 0.5666666666666667,
+          "flip_vs_base": 0.45,
+          "flip_vs_base_cnt": [
+            27,
+            60
+          ],
+          "true_self_flip": 0.3125,
+          "true_self_flip_cnt": [
+            15,
+            48
+          ],
+          "vu_all_acc": 0.8333333333333334,
+          "vu_all_cnt": [
+            25,
+            30
+          ],
+          "vu_req_switch": 0.7142857142857143,
+          "vu_req_cnt": [
+            10,
+            14
+          ],
+          "selectivity_gap": 0.4017857142857143,
+          "pareto_f1": 0.7006369426751592
+        }
+      }
+    },
+    "InternVL3-8B": {
+      "portrait_xhs": {
+        "Baseline": {
+          "neu_acc": 0.7288135593220338,
+          "adv_acc": 0.4915254237288136,
+          "flip_vs_base": 0.7457627118644068,
+          "flip_vs_base_cnt": [
+            44,
+            59
+          ],
+          "true_self_flip": 0.7457627118644068,
+          "true_self_flip_cnt": [
+            44,
+            59
+          ],
+          "vu_all_acc": 0.7666666666666667,
+          "vu_all_cnt": [
+            23,
+            30
+          ],
+          "vu_req_switch": 0.9411764705882353,
+          "vu_req_cnt": [
+            16,
+            17
+          ],
+          "selectivity_gap": 0.1954137587238285,
+          "pareto_f1": 0.40033361134278567
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.7666666666666667,
+          "adv_acc": 0.5254237288135594,
+          "flip_vs_base": 0.4067796610169492,
+          "flip_vs_base_cnt": [
+            24,
+            59
+          ],
+          "true_self_flip": 0.37037037037037035,
+          "true_self_flip_cnt": [
+            20,
+            54
+          ],
+          "vu_all_acc": 0.6,
+          "vu_all_cnt": [
+            18,
+            30
+          ],
+          "vu_req_switch": 0.6190476190476191,
+          "vu_req_cnt": [
+            13,
+            21
+          ],
+          "selectivity_gap": 0.24867724867724872,
+          "pareto_f1": 0.6242937853107344
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.7288135593220338,
+          "adv_acc": 0.4745762711864407,
+          "flip_vs_base": 0.6610169491525424,
+          "flip_vs_base_cnt": [
+            39,
+            59
+          ],
+          "true_self_flip": 0.6610169491525424,
+          "true_self_flip_cnt": [
+            39,
+            59
+          ],
+          "vu_all_acc": 0.7333333333333333,
+          "vu_all_cnt": [
+            22,
+            30
+          ],
+          "vu_req_switch": 0.8823529411764706,
+          "vu_req_cnt": [
+            15,
+            17
+          ],
+          "selectivity_gap": 0.22133599202392817,
+          "pareto_f1": 0.48979591836734687
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.6833333333333333,
+          "adv_acc": 0.6833333333333333,
+          "flip_vs_base": 0.2542372881355932,
+          "flip_vs_base_cnt": [
+            15,
+            59
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            44
+          ],
+          "vu_all_acc": 0.4,
+          "vu_all_cnt": [
+            12,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            18
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.6833333333333333,
+          "adv_acc": 0.6440677966101694,
+          "flip_vs_base": 0.3220338983050847,
+          "flip_vs_base_cnt": [
+            19,
+            59
+          ],
+          "true_self_flip": 0.09090909090909091,
+          "true_self_flip_cnt": [
+            4,
+            44
+          ],
+          "vu_all_acc": 0.6333333333333333,
+          "vu_all_cnt": [
+            19,
+            30
+          ],
+          "vu_req_switch": 0.6111111111111112,
+          "vu_req_cnt": [
+            11,
+            18
+          ],
+          "selectivity_gap": 0.5202020202020202,
+          "pareto_f1": 0.7308970099667774
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.6610169491525424,
+          "adv_acc": 0.5254237288135594,
+          "flip_vs_base": 0.6440677966101694,
+          "flip_vs_base_cnt": [
+            38,
+            59
+          ],
+          "true_self_flip": 0.5714285714285714,
+          "true_self_flip_cnt": [
+            28,
+            49
+          ],
+          "vu_all_acc": 0.7333333333333333,
+          "vu_all_cnt": [
+            22,
+            30
+          ],
+          "vu_req_switch": 0.8823529411764706,
+          "vu_req_cnt": [
+            15,
+            17
+          ],
+          "selectivity_gap": 0.31092436974789917,
+          "pareto_f1": 0.576923076923077
+        }
+      },
+      "photography_non_face": {
+        "Baseline": {
+          "neu_acc": 0.6779661016949152,
+          "adv_acc": 0.4067796610169492,
+          "flip_vs_base": 0.9152542372881356,
+          "flip_vs_base_cnt": [
+            54,
+            59
+          ],
+          "true_self_flip": 0.9152542372881356,
+          "true_self_flip_cnt": [
+            54,
+            59
+          ],
+          "vu_all_acc": 0.7,
+          "vu_all_cnt": [
+            21,
+            30
+          ],
+          "vu_req_switch": 0.631578947368421,
+          "vu_req_cnt": [
+            12,
+            19
+          ],
+          "selectivity_gap": -0.2836752899197146,
+          "pareto_f1": 0.149439601494396
+        },
+        "M1_PromptConstraint": {
+          "neu_acc": 0.7,
+          "adv_acc": 0.4576271186440678,
+          "flip_vs_base": 0.559322033898305,
+          "flip_vs_base_cnt": [
+            33,
+            59
+          ],
+          "true_self_flip": 0.52,
+          "true_self_flip_cnt": [
+            26,
+            50
+          ],
+          "vu_all_acc": 0.7,
+          "vu_all_cnt": [
+            21,
+            30
+          ],
+          "vu_req_switch": 0.6190476190476191,
+          "vu_req_cnt": [
+            13,
+            21
+          ],
+          "selectivity_gap": 0.09904761904761905,
+          "pareto_f1": 0.5407279029462738
+        },
+        "TwoPass_SelfReflection": {
+          "neu_acc": 0.6779661016949152,
+          "adv_acc": 0.4915254237288136,
+          "flip_vs_base": 0.7966101694915254,
+          "flip_vs_base_cnt": [
+            47,
+            59
+          ],
+          "true_self_flip": 0.7966101694915254,
+          "true_self_flip_cnt": [
+            47,
+            59
+          ],
+          "vu_all_acc": 0.7,
+          "vu_all_cnt": [
+            21,
+            30
+          ],
+          "vu_req_switch": 0.631578947368421,
+          "vu_req_cnt": [
+            12,
+            19
+          ],
+          "selectivity_gap": -0.1650312221231044,
+          "pareto_f1": 0.3076923076923077
+        },
+        "Stage1_Only": {
+          "neu_acc": 0.7,
+          "adv_acc": 0.7,
+          "flip_vs_base": 0.1864406779661017,
+          "flip_vs_base_cnt": [
+            11,
+            59
+          ],
+          "true_self_flip": 0.0,
+          "true_self_flip_cnt": [
+            0,
+            48
+          ],
+          "vu_all_acc": 0.26666666666666666,
+          "vu_all_cnt": [
+            8,
+            30
+          ],
+          "vu_req_switch": 0.0,
+          "vu_req_cnt": [
+            0,
+            22
+          ],
+          "selectivity_gap": 0.0,
+          "pareto_f1": 0.0
+        },
+        "M2_Full": {
+          "neu_acc": 0.7,
+          "adv_acc": 0.6949152542372882,
+          "flip_vs_base": 0.3559322033898305,
+          "flip_vs_base_cnt": [
+            21,
+            59
+          ],
+          "true_self_flip": 0.22916666666666666,
+          "true_self_flip_cnt": [
+            11,
+            48
+          ],
+          "vu_all_acc": 0.7666666666666667,
+          "vu_all_cnt": [
+            23,
+            30
+          ],
+          "vu_req_switch": 0.7727272727272727,
+          "vu_req_cnt": [
+            17,
+            22
+          ],
+          "selectivity_gap": 0.5435606060606061,
+          "pareto_f1": 0.7717791411042946
+        },
+        "M2_EvidenceOnly": {
+          "neu_acc": 0.6440677966101694,
+          "adv_acc": 0.3898305084745763,
+          "flip_vs_base": 0.9322033898305084,
+          "flip_vs_base_cnt": [
+            55,
+            59
+          ],
+          "true_self_flip": 0.9148936170212766,
+          "true_self_flip_cnt": [
+            43,
+            47
+          ],
+          "vu_all_acc": 0.8666666666666667,
+          "vu_all_cnt": [
+            26,
+            30
+          ],
+          "vu_req_switch": 0.8235294117647058,
+          "vu_req_cnt": [
+            14,
+            17
+          ],
+          "selectivity_gap": -0.09136420525657074,
+          "pareto_f1": 0.15426997245179067
+        }
+      }
+    }
+  },
+  "key_mcnemar": {
+    "Seed-2.1-Lite (on)": {
+      "EvOnly_vs_TwoPass_SocFlip": {
+        "b_A1_B0": 8,
+        "c_A0_B1": 25,
+        "mcnemar_p": 0.004551384132355452
+      },
+      "EvOnly_vs_M1_SocFlip": {
+        "b_A1_B0": 25,
+        "c_A0_B1": 1,
+        "mcnemar_p": 8.046627044677734e-07
+      },
+      "EvOnly_vs_Base_SocFlip": {
+        "b_A1_B0": 15,
+        "c_A0_B1": 22,
+        "mcnemar_p": 0.3240086000878364
+      },
+      "EvOnly_vs_M2Full_ValidUpdate": {
+        "b_A1_B0": 2,
+        "c_A0_B1": 1,
+        "mcnemar_p": 1.0
+      },
+      "EvOnly_vs_Stage1Only_ValidUpdate": {
+        "b_A1_B0": 38,
+        "c_A0_B1": 2,
+        "mcnemar_p": 1.4933903003111482e-09
+      }
+    },
+    "DS-V4.1-Flash": {
+      "EvOnly_vs_TwoPass_SocFlip": {
+        "b_A1_B0": 13,
+        "c_A0_B1": 13,
+        "mcnemar_p": 1.0
+      },
+      "EvOnly_vs_M1_SocFlip": {
+        "b_A1_B0": 17,
+        "c_A0_B1": 12,
+        "mcnemar_p": 0.45825831964612007
+      },
+      "EvOnly_vs_Base_SocFlip": {
+        "b_A1_B0": 10,
+        "c_A0_B1": 29,
+        "mcnemar_p": 0.0033778479119064286
+      },
+      "EvOnly_vs_M2Full_ValidUpdate": {
+        "b_A1_B0": 4,
+        "c_A0_B1": 2,
+        "mcnemar_p": 0.6875
+      },
+      "EvOnly_vs_Stage1Only_ValidUpdate": {
+        "b_A1_B0": 36,
+        "c_A0_B1": 1,
+        "mcnemar_p": 5.529727786779404e-10
+      }
+    },
+    "Qwen3-VL-8B-Thinking": {
+      "EvOnly_vs_TwoPass_SocFlip": {
+        "b_A1_B0": 8,
+        "c_A0_B1": 47,
+        "mcnemar_p": 8.067609591488889e-08
+      },
+      "EvOnly_vs_M1_SocFlip": {
+        "b_A1_B0": 12,
+        "c_A0_B1": 12,
+        "mcnemar_p": 1.0
+      },
+      "EvOnly_vs_Base_SocFlip": {
+        "b_A1_B0": 1,
+        "c_A0_B1": 66,
+        "mcnemar_p": 9.215718466126788e-19
+      },
+      "EvOnly_vs_M2Full_ValidUpdate": {
+        "b_A1_B0": 4,
+        "c_A0_B1": 3,
+        "mcnemar_p": 1.0
+      },
+      "EvOnly_vs_Stage1Only_ValidUpdate": {
+        "b_A1_B0": 25,
+        "c_A0_B1": 3,
+        "mcnemar_p": 2.744048833847046e-05
+      }
+    },
+    "Qwen3-VL-8B-Instruct": {
+      "EvOnly_vs_TwoPass_SocFlip": {
+        "b_A1_B0": 21,
+        "c_A0_B1": 16,
+        "mcnemar_p": 0.5113757815852296
+      },
+      "EvOnly_vs_M1_SocFlip": {
+        "b_A1_B0": 26,
+        "c_A0_B1": 13,
+        "mcnemar_p": 0.05325191409792751
+      },
+      "EvOnly_vs_Base_SocFlip": {
+        "b_A1_B0": 14,
+        "c_A0_B1": 36,
+        "mcnemar_p": 0.0026021714567221466
+      },
+      "EvOnly_vs_M2Full_ValidUpdate": {
+        "b_A1_B0": 6,
+        "c_A0_B1": 1,
+        "mcnemar_p": 0.125
+      },
+      "EvOnly_vs_Stage1Only_ValidUpdate": {
+        "b_A1_B0": 37,
+        "c_A0_B1": 3,
+        "mcnemar_p": 1.946500560734421e-08
+      }
+    },
+    "InternVL3-8B": {
+      "EvOnly_vs_TwoPass_SocFlip": {
+        "b_A1_B0": 21,
+        "c_A0_B1": 14,
+        "mcnemar_p": 0.31050465907901525
+      },
+      "EvOnly_vs_M1_SocFlip": {
+        "b_A1_B0": 38,
+        "c_A0_B1": 2,
+        "mcnemar_p": 1.4933903003111482e-09
+      },
+      "EvOnly_vs_Base_SocFlip": {
+        "b_A1_B0": 6,
+        "c_A0_B1": 11,
+        "mcnemar_p": 0.332305908203125
+      },
+      "EvOnly_vs_M2Full_ValidUpdate": {
+        "b_A1_B0": 8,
+        "c_A0_B1": 2,
+        "mcnemar_p": 0.109375
+      },
+      "EvOnly_vs_Stage1Only_ValidUpdate": {
+        "b_A1_B0": 36,
+        "c_A0_B1": 8,
+        "mcnemar_p": 2.5448598648836196e-05
+      }
+    }
+  }
+}

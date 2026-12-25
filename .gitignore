@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.jsonl
+data/ava_nonface/images/
+data/images/
+.env
+local_config/
